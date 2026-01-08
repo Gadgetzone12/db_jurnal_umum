@@ -1,0 +1,5 @@
+Tanggal,Kode_Akun,Nama_Akun,Debit,Kredit,Keterangan
+1/1/2026,101,Kas,1.000.000,0,Modal awal
+1/1/2026,301,Modal,0,1.000.000,Modal awal
+1/2/2026,104,Perlengkapan,200,0,Beli ATK
+1/2/2026,101,Kas,0,200,Beli ATK
